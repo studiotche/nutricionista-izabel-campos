@@ -92,7 +92,7 @@ export const site = {
   // Textos alternativos das quatro imagens que mudam por cliente.
   alts: {
     hero: "Nutricionista Izabel Campos, de jaleco branco, sorrindo apoiada na bancada do consultório",
-    about: "Nutricionista Izabel Campos no consultório, ao lado de um porta-retrato e de uma orquídea branca",
+    about: "Nutricionista Izabel Campos, de jaleco branco, sorrindo e segurando um adipômetro digital",
     consultorio: "Nutricionista Izabel Campos sorrindo, de jaleco branco, no consultório em Esteio",
     atendimento:
       "Logo da nutricionista Izabel Campos: monograma IC em verde com a balança e o bastão em rosé",

@@ -30,7 +30,7 @@ Em `public/assets/images/`:
 | --- | --- | --- | --- |
 | Fundo do hero (desktop e celular) | `hero-izabel-campos.webp` · `hero-mobile-izabel-campos.webp` | 1920×1000 · 800×850 (recorte centrado nela) | Foto dela com o monograma ao fundo, enviada pelo estúdio |
 | Prévia de link (Open Graph) | `og-izabel-campos.webp` | 1200×630 | Hero |
-| Sobre a profissional | `sobre-izabel-campos.webp` | 920×1200 | Mesma foto, enquadramento inteiro |
+| Sobre a profissional | `sobre-izabel-campos.webp` | 920×1200 (ampliada de um original de 506×506) | Foto dela com o adipômetro, enviada pelo estúdio |
 | Galeria (ela) | `consultorio-izabel-campos.webp` | 1160×760 | Mesma foto, do rosto aos ombros |
 | Galeria (logo) | `logo-consultorio-izabel-campos.webp` | 1160×760 | Logo circular vetorizado |
 | Favicon | `favicon-izabel-campos.webp` | 256×256 | Monograma do logo |
