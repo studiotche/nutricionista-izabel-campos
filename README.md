@@ -31,8 +31,8 @@ Em `public/assets/images/`:
 | Fundo do hero (desktop e celular) | `hero-izabel-campos.webp` · `hero-mobile-izabel-campos.webp` | 1920×1000 · 800×850 (recorte centrado nela) | Foto dela com o monograma ao fundo, enviada pelo estúdio |
 | Prévia de link (Open Graph) | `og-izabel-campos.webp` | 1200×630 | Hero |
 | Sobre a profissional | `sobre-izabel-campos.webp` | 920×1200 (ampliada de um original de 506×506) | Foto dela com o adipômetro, enviada pelo estúdio |
-| Galeria (ela) | `consultorio-izabel-campos.webp` | 1160×760 | Mesma foto, do rosto aos ombros |
-| Galeria (logo) | `logo-consultorio-izabel-campos.webp` | 1160×760 | Logo circular vetorizado |
+| Galeria (laranjas) | `laranjas-izabel-campos.webp` | 1160×760 | Ensaio de Fernanda Fernandes, enviada pelo estúdio (assinatura fora do recorte) |
+| Galeria (jaleco) | `jaleco-izabel-campos.webp` | 1160×760 | Ela de jaleco em frente ao logo, enviada pelo estúdio |
 | Favicon | `favicon-izabel-campos.webp` | 256×256 | Monograma do logo |
 
 A foto é de **Fernanda Fernandes, Fotógrafa de Família** (a assinatura dela fica fora dos recortes). Vale confirmar o crédito e o uso com a profissional.
@@ -41,7 +41,6 @@ A foto é de **Fernanda Fernandes, Fotógrafa de Família** (a assinatura dela f
 
 - Confirmar o número do **CRN** (campo `crn`, hoje vazio: fica de fora do rodapé e do Schema).
 - Confirmar se atende **online** e um **e-mail** de contato.
-- Fotos: o site usa uma única foto dela (a do Google), em recortes diferentes. Mais fotos do ensaio ou do consultório deixariam o site mais variado.
 
 ## Desenvolvimento
 

@@ -93,9 +93,9 @@ export const site = {
   alts: {
     hero: "Nutricionista Izabel Campos, de jaleco branco, sorrindo apoiada na bancada do consultório",
     about: "Nutricionista Izabel Campos, de jaleco branco, sorrindo e segurando um adipômetro digital",
-    consultorio: "Nutricionista Izabel Campos sorrindo, de jaleco branco, no consultório em Esteio",
+    consultorio: "Nutricionista Izabel Campos, de camisa rosa, segurando duas metades de laranja, uma em frente ao olho",
     atendimento:
-      "Logo da nutricionista Izabel Campos: monograma IC em verde com a balança e o bastão em rosé",
+      "Nutricionista Izabel Campos sorrindo, de jaleco branco e camisa rosa, em frente ao logo no consultório",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-izabel-campos.svg",
@@ -105,8 +105,8 @@ export const site = {
     about: "/assets/images/sobre-izabel-campos.webp",
     processBg: "/assets/images/fundo-folhas-izabel-campos.webp",
     favicon: "/assets/images/favicon-izabel-campos.webp",
-    consultorio: "/assets/images/consultorio-izabel-campos.webp",
-    atendimento: "/assets/images/logo-consultorio-izabel-campos.webp",
+    consultorio: "/assets/images/laranjas-izabel-campos.webp",
+    atendimento: "/assets/images/jaleco-izabel-campos.webp",
   },
 } as const;
 
